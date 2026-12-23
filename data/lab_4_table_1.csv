@@ -1,0 +1,6 @@
+parameter,value,unit
+M_drum,500.0,g
+m_rod,179.3,g
+m_load,115.7,g
+l_rod,43.5,cm
+l_A,21.0,cm
